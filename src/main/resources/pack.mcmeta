@@ -1,9 +1,8 @@
 {
   "pack": {
-    "pack_format": 88,
-    "supported_formats": [57, 101],
-    "description": "Hands Off, Villagers! — stops villagers from picking up torchflower and pitcher seeds. Respect the seeds. Respect yourself.",
-    "min_format": [57, 0],
-    "max_format": [101, 1]
+    "pack_format": 101,
+    "description": "${mod_description}",
+    "min_format": [101, 1],
+    "max_format": [107, 1]
   }
 }
